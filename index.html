@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Mania | Your Cinema World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h1 class="logo">MOVIE <span>MANIA</span></h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO YOUR CINEMA WORLD</p>
+            <h2>Lights. Camera.<br><span>Entertainment!</span></h2>
+            <p>Discover amazing movies, explore different genres and find the perfect film for your next movie night.</p>
+            <a href="#movies" class="main-button">EXPLORE MOVIES</a>
+        </div>
+        <div class="hero-symbol"><img src="https://dx35vtwkllhj9.cloudfront.net/universalstudios/the-odyssey/images/regions/ca/onesheet.jpg" alt="The Odyssey movie poster"></div>
+    </section>
+
+    <section class="movie-section" id="movies">
+        <p class="tagline">WHAT EVERYONE IS WATCHING</p>
+        <h2 class="section-title">Trending Movies 2026</h2>
+
+        <div class="search-area">
+            <input type="text" id="search" placeholder="Search your favourite movie..." onkeyup="searchMovies()">
+
+            <select id="genre" onchange="searchMovies()">
+                <option value="all">All Categories</option>
+                <option value="Action">Action</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Animation">Animation</option>
+                <option value="Sci-Fi">Sci-Fi</option>
+                <option value="Drama">Drama</option>
+                <option value="Horror">Horror</option>
+            </select>
+        </div>
+
+        <div class="movie-container" id="movieContainer">
+
+            <div class="movie-card" data-genre="Action">
+                <div class="poster"><img src="https://imgix.hoyts.com.au/mx/posters/au/spider-man-brand-new-day-5e94394a.jpg" alt="Spider-Man Brand New Day poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #1</span>
+                    <h3>Spider-Man: Brand New Day</h3>
+                    <p>Action | 2026</p>
+                    <p class="rating">★ Popular 2026 release</p>
+                    <button onclick="showDetails('Spider-Man: Brand New Day', 'Peter Parker protects New York as Spider-Man while facing a new threat.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Adventure">
+                <div class="poster"><img src="https://dx35vtwkllhj9.cloudfront.net/universalstudios/the-odyssey/images/regions/ca/onesheet.jpg" alt="The Odyssey movie poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #2</span>
+                    <h3>The Odyssey</h3>
+                    <p>Adventure | 2026</p>
+                    <p class="rating">★ Popular 2026 release</p>
+                    <button onclick="showDetails('The Odyssey', 'A mythic adventure inspired by the legendary journey of Odysseus.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Adventure">
+                <div class="poster"><img src="https://cdn.moviepilot.de/files/92d4bc2c51acde1b1657c5ce4717d62efebd8af911952709dca66921df54/copyright/Hunger-Games-SunriseReaping.jpeg" alt="The Hunger Games Sunrise on the Reaping poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #3</span>
+                    <h3>The Hunger Games: Sunrise on the Reaping</h3>
+                    <p>Adventure | 2026</p>
+                    <p class="rating">★ Popular 2026 release</p>
+                    <button onclick="showDetails('The Hunger Games: Sunrise on the Reaping', 'A new chapter in the Hunger Games story, set during the 50th games.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Action">
+                <div class="poster"><img src="https://catalog.cinema-api.com/cf/images/ncg-images/04a9cb3d9fd24b45af544b44cd4b4105.jpg?version=BDA0A2AE6D2C54940BE5B87E4252394E" alt="Avengers Doomsday poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #4</span>
+                    <h3>Avengers: Doomsday</h3>
+                    <p>Action | 2026</p>
+                    <p class="rating">★ Major cinema release</p>
+                    <button onclick="showDetails('Avengers: Doomsday', 'Marvel heroes face a major new threat in this superhero event.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Sci-Fi">
+                <div class="poster"><img src="https://mma.prnasia.com/media2/3004972/ADFC_4.jpg?p=publish" alt="Dune Part Three poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #5</span>
+                    <h3>Dune: Part Three</h3>
+                    <p>Sci-Fi | 2026</p>
+                    <p class="rating">★ Major cinema release</p>
+                    <button onclick="showDetails('Dune: Part Three', 'The epic science-fiction saga continues on the desert planet Arrakis.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Animation">
+                <div class="poster"><img src="https://cdn.teater.co/imgs/toy-story-5-2026_600_880.webp" alt="Toy Story 5 poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #6</span>
+                    <h3>Toy Story 5</h3>
+                    <p>Animation | 2026</p>
+                    <p class="rating">★ Popular family movie</p>
+                    <button onclick="showDetails('Toy Story 5', 'Woody, Buzz and their friends return for another animated adventure.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Animation">
+                <div class="poster"><img src="https://dx35vtwkllhj9.cloudfront.net/disney/hoppers/images/regions/ca/onesheet.jpg" alt="Hoppers movie poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #7</span>
+                    <h3>Hoppers</h3>
+                    <p>Animation | 2026</p>
+                    <p class="rating">★ Popular family movie</p>
+                    <button onclick="showDetails('Hoppers', 'An animated comedy adventure about a girl exploring the animal world.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+            <div class="movie-card" data-genre="Horror">
+                <div class="poster"><img src="https://image.tmdb.org/t/p/original/dw3As54Cpeprc5KmTzRRF9GP8Dn.jpg" alt="Obsession movie poster" loading="lazy"></div>
+                <div class="movie-info">
+                    <span class="trend-label">TRENDING #8</span>
+                    <h3>Obsession</h3>
+                    <p>Horror | 2026</p>
+                    <p class="rating">★ Popular 2026 release</p>
+                    <button onclick="showDetails('Obsession', 'A supernatural thriller about a wish that takes an unexpected turn.')">Movie Details</button>
+                    <button class="fav-button" onclick="toggleFavourite(this)">♡ Favourite</button>
+                </div>
+            </div>
+
+        </div>
+        <p id="noResult">No movies found. Try another name or category.</p>
+    </section>
+
+    <section class="categories" id="categories">
+        <p class="tagline">CHOOSE YOUR MOOD</p>
+        <h2 class="section-title">Movie Categories</h2>
+        <div class="category-list">
+            <div>💥 <span>Action</span></div>
+            <div>🧭 <span>Adventure</span></div>
+            <div>😂 <span>Comedy</span></div>
+            <div>❤️ <span>Romance</span></div>
+            <div>🚀 <span>Sci-Fi</span></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-icon">🍿</div>
+        <div>
+            <p class="tagline">ABOUT MOVIE MANIA</p>
+            <h2>Your next movie night starts here.</h2>
+            <p>Movie Mania is a movie discovery website where visitors can explore films, search by title, filter by category and save their favourites. This project is created using HTML, CSS and JavaScript.</p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <p class="tagline">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h2 class="section-title">Contact Us</h2>
+        <form onsubmit="sendMessage(event)">
+            <input type="text" id="visitorName" placeholder="Your name" required>
+            <input type="email" id="visitorEmail" placeholder="Your email" required>
+            <textarea id="visitorMessage" placeholder="Write your message..." required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <h2 class="logo">MOVIE <span>MANIA</span></h2>
+        <p>Made for movie lovers | Student Project</p>
+        <p>© 2026 Movie Mania</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
